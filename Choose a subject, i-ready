@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loading...</title>
+    <!-- Thanks to toothpaste network for this file which injects itself into the lates version of c0ws unblock -->
+</head>
+<body>
+    <script>
+        fetch('https://raw.githubusercontent.com/the-chicken-man/the-chicken-man.github.io/main/c0ws/index.html')
+            .then(response => response.text())
+            .then(html => {
+                document.open();
+                document.write(html);
+                document.close();
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                document.body.innerHTML = '<h1>Failed to load, please try again later</h1>';
+            });
+    </script>
+</body>
+</html>
